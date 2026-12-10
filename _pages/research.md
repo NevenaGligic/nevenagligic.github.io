@@ -5,9 +5,26 @@ permalink: /research/
 author_profile: true
 ---
 
-Below are the projects I have worked on so far, both published and ongoing, starting from the most recent one. Also on [Google Scholar](https://scholar.google.com/citations?user=MDAYFawAAAAJ&hl=en) and [ORCID](https://orcid.org/0009-0005-1742-0137).
+Below are the projects I have worked on so far, both published and ongoing. Also on [Google Scholar](https://scholar.google.com/citations?user=MDAYFawAAAAJ&hl=en) and [ORCID](https://orcid.org/0009-0005-1742-0137).
 
 Equal contribution denoted by \*.
+
+---
+
+## Robust-by-Design Distributional Learning from Contaminated Samples
+
+**Nevena Gligić**, Arya Farahi. *NeurIPS (Main Track)*, 2026. Poster presentation.
+
+[arXiv](https://arxiv.org/abs/2610.40884) · [NeurIPS page](https://neurips.cc/virtual/2026/loc/paris/poster/154903) · [Code](https://github.com/NevenaGligic/CC-MMD) · [Video](https://www.youtube.com/watch?v=rRlbWiD3NBs)
+{: .notice--info}
+
+**Research Question.** How to achieve a distributional objective when the training sample is contaminated?
+
+**Approach.** CC-MMD (contamination-corrected maximum mean discrepancy) is a design-based estimator that combines cheap, noisy proxy scores over the full sample with audited residual corrections over a small verified subset, to recover the oracle MMD that would have been measured on clean data.
+
+**Applications.** Galaxy population inference with star contamination, LLM-assisted filtering of political content, and species-distribution inference from environmental DNA.
+
+**Methods.** Normalizing flows (IAF), VAE, GAN, MLP.
 
 ---
 
@@ -25,23 +42,6 @@ Pietro Carlotti\*, **Nevena Gligić**\*, Arya Farahi. *STAI-X*, 2026. &nbsp;<spa
 **Applications.** Fraud detection, medical diagnosis, autonomous driving, and disaster response management — domains where a confidently wrong answer is far more costly than an abstention.
 
 **Methods.** Normalizing flows (MAF), evidential deep learning.
-
----
-
-## Robust-by-Design Distributional Learning from Contaminated Samples
-
-**Nevena Gligić**, Arya Farahi. *Under review, 2026.*
-
-Paper and code coming soon. · [Video](https://www.youtube.com/watch?v=rRlbWiD3NBs)
-{: .notice--info}
-
-**Research Question.** How to achieve a distributional objective when the training sample is contaminated?
-
-**Approach.** CC-MMD (contamination-corrected maximum mean discrepancy) is a design-based estimator that combines cheap, noisy proxy scores over the full sample with audited residual corrections over a small verified subset, to recover the oracle MMD that would have been measured on clean data.
-
-**Applications.** Galaxy population inference with star contamination, LLM-assisted filtering of political content, and species-distribution inference from environmental DNA.
-
-**Methods.** Normalizing flows (IAF), VAE, GAN, MLP.
 
 ---
 
@@ -64,10 +64,7 @@ Paper and code coming soon. · [Poster](/files/bpsd_poster.pdf)
 
 ## AI-Driven Utility Monitoring and Anomaly Detection for City-Operated Buildings
 
-**Nevena Gligić**, Vineet Burugu, Arya Farahi, Matt Kammer-Kerwick. *In preparation.* In collaboration with the City of Austin.
-
-Paper coming soon.
-{: .notice--info}
+**Nevena Gligić**, Vineet Burugu, Arya Farahi, Matt Kammer-Kerwick. Applied project in collaboration with the City of Austin.
 
 **Research Question.** How to detect extreme energy consumption across a portfolio of city-operated buildings in real time?
 
